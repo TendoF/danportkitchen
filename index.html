@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danport Kitchens | Premium Interior Design | Zimbabwe</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Outfit',sans-serif;background:#fdf8f3;color:#2c2416;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+:root{
+  --clay:#c4794a;
+  --clay2:#d4895a;
+  --clay-light:#f5ebe0;
+  --cream:#fdf8f3;
+  --warm:#f7efe4;
+  --sand:#e8d5be;
+  --stone:#8a7560;
+  --bark:#5c4a32;
+  --text:#4a3c2c;
+  --muted:#9a8878;
+  --border:#e5d5c0;
+  --white:#fffcf8;
+  --gold:#c8973a;
+  --sage:#7a9e7e;
+}
+
+/* ─── TOPBAR ─── */
+.topbar{background:var(--bark);padding:10px 0}
+.topbar .inner{max-width:1360px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between}
+.topbar-left{display:flex;gap:8px}
+.tb-icon{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;transition:all .25s;border:1px solid rgba(255,255,255,.15)}
+.tb-icon:hover{background:var(--clay);border-color:var(--clay)}
+.topbar-right{display:flex;gap:32px;align-items:center}
+.tb-lbl{font-size:10px;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:1px;display:block}
+.tb-val{font-size:12px;font-weight:500;color:rgba(255,255,255,.85)}
+.tb-val a{color:rgba(255,255,255,.85);transition:color .2s}
+.tb-val a:hover{color:#fff}
+
+/* ─── NAV ─── */
+nav{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;backdrop-filter:blur(12px)}
+.nav-inner{max-width:1360px;margin:0 auto;padding:0 40px;display:flex;align-items:center;height:74px;gap:16px}
+.logo-wrap{display:flex;align-items:center;gap:14px;margin-right:auto;flex-shrink:0}
+.logo-mark{width:48px;height:48px;border-radius:50%;background:var(--clay);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .3s}
+.logo-wrap:hover .logo-mark{transform:rotate(-5deg) scale(1.05)}
+.logo-mark svg{width:26px;height:26px}
+.logo-text strong{font-family:'Bodoni Moda',serif;font-size:18px;font-weight:700;color:var(--bark);display:block;line-height:1.1;letter-spacing:.3px}
+.logo-text span{font-size:9.5px;color:var(--clay);font-weight:500;letter-spacing:2.5px;text-transform:uppercase}
+.nav-menu{display:flex;align-items:center;list-style:none}
+.nav-menu>li>a{display:flex;align-items:center;gap:4px;padding:0 15px;height:74px;font-size:13px;font-weight:500;color:var(--text);transition:color .2s;white-space:nowrap;position:relative}
+.nav-menu>li>a::after{content:'';position:absolute;bottom:0;left:15px;right:15px;height:2px;background:var(--clay);transform:scaleX(0);transition:transform .28s;transform-origin:left}
+.nav-menu>li>a:hover{color:var(--clay)}
+.nav-menu>li>a:hover::after{transform:scaleX(1)}
+.nav-menu>li.hd>a .arr{font-size:8px;transition:transform .2s}
+.nav-menu>li:hover .arr{transform:rotate(180deg)}
+.drop{position:absolute;top:100%;left:0;background:var(--white);min-width:210px;border:1px solid var(--border);box-shadow:0 20px 50px rgba(92,74,50,.12);opacity:0;pointer-events:none;transform:translateY(8px);transition:all .25s cubic-bezier(.16,1,.3,1);z-index:200}
+.nav-menu>li{position:relative}
+.nav-menu>li:hover .drop{opacity:1;pointer-events:all;transform:translateY(0)}
+.drop a{display:block;padding:11px 20px;font-size:12.5px;color:var(--text);border-bottom:1px solid var(--border);transition:all .15s}
+.drop a:last-child{border-bottom:none}
+.drop a:hover{background:var(--clay-light);color:var(--clay);padding-left:26px}
+.nav-cta{background:var(--clay);color:#fff;padding:0 24px;height:44px;display:flex;align-items:center;font-weight:600;font-size:12px;letter-spacing:.6px;text-transform:uppercase;transition:all .28s;white-space:nowrap;flex-shrink:0;border-radius:40px;gap:6px}
+.nav-cta:hover{background:var(--bark);transform:translateY(-1px);box-shadow:0 8px 24px rgba(196,121,74,.35)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:8px;margin-left:auto}
+.hamburger span{width:22px;height:2px;background:var(--bark);transition:all .28s;display:block;transform-origin:center}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{display:none;background:var(--white);border-top:1px solid var(--border);overflow:hidden;max-height:0;transition:max-height .4s cubic-bezier(.16,1,.3,1)}
+.mob-menu.open{max-height:600px}
+.mob-menu a{display:block;padding:15px 24px;font-size:14px;font-weight:500;color:var(--text);border-bottom:1px solid var(--border)}
+.mob-menu a:hover{background:var(--clay-light);color:var(--clay)}
+.mob-menu .mob-cta{background:var(--clay);color:#fff;font-weight:700;text-align:center}
+
+/* ─── PROMO ─── */
+.promo-banner{background:var(--clay-light);border-bottom:1px solid var(--sand);padding:12px 0;text-align:center}
+.promo-banner p{color:var(--bark);font-size:13px;font-weight:500}
+.promo-banner strong{font-weight:700;color:var(--clay)}
+.promo-banner a{color:var(--clay);font-weight:700;border-bottom:1px solid var(--clay);padding-bottom:1px;margin-left:8px}
+
+/* ═══════════════════════════
+   HERO
+═══════════════════════════ */
+#hero{
+  position:relative;
+  min-height:100vh;
+  background:var(--warm);
+  display:flex;
+  overflow:hidden;
+}
+/* Decorative arcs */
+.hero-arc{
+  position:absolute;
+  border-radius:50%;
+  pointer-events:none;
+}
+.hero-arc-1{
+  width:700px;height:700px;
+  border:1px solid rgba(196,121,74,.1);
+  top:-200px;right:-200px;
+}
+.hero-arc-2{
+  width:500px;height:500px;
+  border:1px solid rgba(196,121,74,.08);
+  top:-100px;right:-100px;
+}
+.hero-arc-3{
+  width:280px;height:280px;
+  background:radial-gradient(circle,rgba(196,121,74,.08) 0%,transparent 70%);
+  bottom:10%;left:5%;
+}
+
+.hero-layout{
+  position:relative;z-index:2;
+  flex:1;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  max-width:1360px;
+  width:100%;
+  margin:0 auto;
+  padding:0 40px;
+  align-items:center;
+  gap:60px;
+  padding-top:40px;
+  padding-bottom:40px;
+}
+
+.hero-left{}
+
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:30px;
+  opacity:0;animation:fadeUp .8s cubic-bezier(.16,1,.3,1) .2s forwards;
+}
+.hero-eyebrow-line{width:32px;height:1px;background:var(--clay)}
+.hero-eyebrow-text{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--clay)}
+
+.hero-heading{
+  font-family:'Bodoni Moda',serif;
+  font-size:clamp(44px,5.2vw,78px);
+  font-weight:700;
+  color:var(--bark);
+  line-height:1.06;
+  letter-spacing:-1px;
+  margin-bottom:24px;
+  opacity:0;
+  animation:fadeUp .9s cubic-bezier(.16,1,.3,1) .35s forwards;
+}
+.hero-heading em{font-style:italic;color:var(--clay)}
+
+.hero-body{
+  font-size:clamp(14px,1.2vw,16px);
+  color:var(--stone);
+  line-height:1.85;
+  max-width:420px;
+  margin-bottom:40px;
+  font-weight:300;
+  opacity:0;
+  animation:fadeUp .9s cubic-bezier(.16,1,.3,1) .5s forwards;
+}
+
+.hero-actions{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:56px;
+  opacity:0;animation:fadeUp .9s cubic-bezier(.16,1,.3,1) .65s forwards;
+}
+.hero-btn-main{
+  background:var(--clay);color:#fff;padding:16px 36px;
+  font-weight:600;font-size:13px;letter-spacing:.5px;text-transform:uppercase;
+  border-radius:40px;transition:all .3s;border:2px solid var(--clay);
+}
+.hero-btn-main:hover{background:var(--bark);border-color:var(--bark);transform:translateY(-2px);box-shadow:0 12px 32px rgba(196,121,74,.35)}
+.hero-btn-ghost{
+  background:transparent;color:var(--bark);padding:16px 32px;
+  font-weight:500;font-size:13px;border:1.5px solid var(--sand);
+  border-radius:40px;transition:all .3s;display:flex;align-items:center;gap:8px;
+}
+.hero-btn-ghost:hover{border-color:var(--clay);color:var(--clay);transform:translateY(-2px)}
+
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  border-top:1px solid var(--sand);padding-top:32px;
+  opacity:0;animation:fadeUp .9s cubic-bezier(.16,1,.3,1) .8s forwards;
+}
+.hero-stat{padding:0 20px 0 0;border-right:1px solid var(--sand)}
+.hero-stat:last-child{border-right:none;padding-left:20px;padding-right:0}
+.hero-stat:nth-child(2){padding-left:20px}
+.hero-stat-num{font-family:'Bodoni Moda',serif;font-size:clamp(30px,2.8vw,44px);font-weight:700;color:var(--bark);line-height:1;letter-spacing:-1px}
+.hero-stat-num .plus{color:var(--clay);font-size:.7em}
+.hero-stat-lbl{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-top:5px;font-weight:500}
+
+/* Hero right — image collage */
+.hero-right{
+  position:relative;height:580px;
+  opacity:0;animation:fadeUp .9s cubic-bezier(.16,1,.3,1) .4s forwards;
+}
+.hero-img-main{
+  position:absolute;top:0;right:0;width:80%;height:74%;
+  object-fit:cover;border-radius:180px 180px 8px 8px;
+  box-shadow:0 40px 80px rgba(92,74,50,.2);
+}
+.hero-img-sm1{
+  position:absolute;bottom:0;left:0;width:48%;height:46%;
+  object-fit:cover;border-radius:8px 8px 120px 8px;
+  box-shadow:0 24px 50px rgba(92,74,50,.15);
+  border:6px solid var(--cream);
+}
+.hero-img-sm2{
+  position:absolute;bottom:8%;right:0;width:38%;height:38%;
+  object-fit:cover;border-radius:8px;
+  box-shadow:0 20px 40px rgba(92,74,50,.15);
+  border:6px solid var(--cream);
+}
+.hero-float-badge{
+  position:absolute;top:35%;left:30%;
+  background:var(--white);
+  padding:16px 20px;border-radius:12px;
+  box-shadow:0 20px 50px rgba(92,74,50,.15);
+  border:1px solid var(--border);
+  animation:floatBadge 4s ease-in-out infinite;
+  z-index:3;text-align:center;
+  min-width:120px;
+}
+@keyframes floatBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-float-badge .badge-num{font-family:'Bodoni Moda',serif;font-size:28px;font-weight:700;color:var(--clay);line-height:1;display:block}
+.hero-float-badge .badge-lbl{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-top:3px}
+/* Tag pill */
+.hero-tag-pill{
+  position:absolute;bottom:28%;right:-8px;
+  background:var(--clay);color:#fff;
+  padding:10px 16px;border-radius:40px;
+  font-size:11px;font-weight:600;letter-spacing:.5px;
+  box-shadow:0 8px 24px rgba(196,121,74,.4);
+  z-index:3;white-space:nowrap;
+}
+
+/* Scroll line */
+.hero-scroll{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;z-index:3;opacity:0;animation:fadeIn 1s ease 1.2s forwards}
+.scroll-track{width:1px;height:48px;background:var(--sand);position:relative;overflow:hidden}
+.scroll-track::after{content:'';position:absolute;top:-100%;left:0;right:0;height:100%;background:var(--clay);animation:scrollDown 2s ease infinite}
+@keyframes scrollDown{to{top:200%}}
+.scroll-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* ─── GLOBAL SECTION ─── */
+section{padding:96px 0}
+.wrap{max-width:1360px;margin:0 auto;padding:0 40px}
+.sec-eyebrow{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:3px;color:var(--clay);margin-bottom:12px;display:block}
+.sec-title{font-family:'Bodoni Moda',serif;font-size:clamp(26px,3vw,48px);font-weight:700;color:var(--bark);line-height:1.1;letter-spacing:-.5px}
+.sec-sub{font-size:15px;color:var(--stone);line-height:1.85;margin-top:14px;max-width:540px;font-weight:300}
+.sec-head{margin-bottom:60px}
+.sec-head.center{text-align:center}
+.sec-head.center .sec-sub{margin:14px auto 0}
+
+.btn-clay{display:inline-block;background:var(--clay);color:#fff;padding:14px 32px;font-weight:600;font-size:13px;border:none;cursor:pointer;transition:all .28s;letter-spacing:.4px;border-radius:40px}
+.btn-clay:hover{background:var(--bark);transform:translateY(-2px);box-shadow:0 10px 28px rgba(196,121,74,.35)}
+.btn-outline-clay{display:inline-block;background:transparent;color:var(--clay);padding:13px 30px;font-weight:600;font-size:13px;border:1.5px solid var(--clay);cursor:pointer;transition:all .28s;border-radius:40px}
+.btn-outline-clay:hover{background:var(--clay);color:#fff;transform:translateY(-2px)}
+
+/* ─── ABOUT ─── */
+#about{background:var(--white)}
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-main{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:120px 8px 120px 8px;display:block;box-shadow:0 32px 64px rgba(92,74,50,.15)}
+.about-badge{position:absolute;bottom:-20px;right:-20px;background:var(--clay);color:#fff;padding:28px 30px;text-align:center;border-radius:8px;box-shadow:0 16px 40px rgba(196,121,74,.35)}
+.about-badge .big{font-family:'Bodoni Moda',serif;font-size:46px;font-weight:700;line-height:1;display:block}
+.about-badge .sm{font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:.85;margin-top:4px;display:block}
+.about-txt p{font-size:15px;color:var(--stone);line-height:1.9;margin:16px 0 26px;font-weight:300}
+.about-checks{display:flex;flex-direction:column;gap:12px;margin-bottom:30px}
+.about-check{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--bark);font-weight:500}
+.chk{width:22px;height:22px;border-radius:50%;background:var(--clay-light);border:1px solid var(--sand);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.chk svg{width:11px;height:11px;stroke:var(--clay);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.about-tag{background:var(--clay-light);border:1px solid var(--sand);padding:6px 14px;font-size:11.5px;font-weight:500;color:var(--clay);border-radius:40px}
+
+/* ─── PRODUCTS / CATALOGUE ─── */
+#catalogue{background:var(--warm)}
+.cat-intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
+.cat-intro-right{text-align:right}
+
+/* Filter tabs */
+.cat-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.cat-filter{background:var(--white);border:1.5px solid var(--border);color:var(--stone);padding:8px 20px;font-size:12.5px;font-weight:500;border-radius:40px;cursor:pointer;transition:all .25s}
+.cat-filter.active,.cat-filter:hover{background:var(--clay);border-color:var(--clay);color:#fff}
+
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.prod-card{background:var(--white);border:1px solid var(--border);overflow:hidden;cursor:pointer;transition:all .35s cubic-bezier(.16,1,.3,1);border-radius:12px;display:flex;flex-direction:column}
+.prod-card:hover{box-shadow:0 24px 60px rgba(92,74,50,.14);transform:translateY(-6px);border-color:transparent}
+.prod-img{position:relative;overflow:hidden;aspect-ratio:4/3}
+.prod-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1);display:block}
+.prod-card:hover .prod-img img{transform:scale(1.08)}
+.prod-badge-pill{position:absolute;top:12px;left:12px;background:var(--clay);color:#fff;font-size:9.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;z-index:2;border-radius:40px}
+.prod-badge-pill.special{background:var(--sage)}
+.prod-badge-pill.exclusive{background:var(--bark)}
+.prod-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(92,74,50,.85) 0%,rgba(92,74,50,.3) 100%);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .35s}
+.prod-card:hover .prod-overlay{opacity:1}
+.prod-overlay-btn{background:var(--white);color:var(--clay);font-weight:700;font-size:12px;padding:11px 26px;letter-spacing:.5px;text-transform:uppercase;border:none;cursor:pointer;border-radius:40px;transition:all .2s}
+.prod-overlay-btn:hover{background:var(--clay);color:#fff}
+.prod-body{padding:20px 22px;flex:1;display:flex;flex-direction:column}
+.prod-cat{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--clay);margin-bottom:6px}
+.prod-title{font-family:'Bodoni Moda',serif;font-size:18px;font-weight:600;color:var(--bark);margin-bottom:8px;line-height:1.25}
+.prod-desc{font-size:12.5px;color:var(--stone);line-height:1.65;flex:1;margin-bottom:14px;font-weight:300}
+.prod-footer{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--border)}
+.prod-price-from{font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block}
+.prod-price-amount{font-family:'Bodoni Moda',serif;font-size:21px;font-weight:700;color:var(--clay);line-height:1}
+.prod-price-old{font-size:11px;color:var(--muted);text-decoration:line-through;margin-left:4px}
+.prod-cta{background:var(--clay-light);color:var(--clay);font-size:11px;font-weight:700;padding:9px 16px;border:none;cursor:pointer;transition:all .22s;text-transform:uppercase;letter-spacing:.5px;border-radius:40px}
+.prod-cta:hover{background:var(--clay);color:#fff}
+
+/* ─── WHY ─── */
+#why{background:var(--white);padding:88px 0}
+.why-g{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-c{background:var(--warm);border:1px solid var(--border);padding:40px 28px;text-align:center;transition:all .35s cubic-bezier(.16,1,.3,1);border-radius:16px;position:relative;overflow:hidden}
+.why-c::before{content:'';position:absolute;inset:0;background:var(--clay);transform:translateY(102%);transition:transform .38s cubic-bezier(.16,1,.3,1);border-radius:16px}
+.why-c:hover::before{transform:translateY(0)}
+.why-c:hover h3,.why-c:hover p{color:#fff}
+.why-c:hover .why-icon{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.2)}
+.why-c:hover .why-icon svg{stroke:#fff}
+.why-icon{width:58px;height:58px;border-radius:12px;background:var(--clay-light);border:1px solid var(--sand);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;transition:all .35s;position:relative;z-index:1}
+.why-icon svg{width:24px;height:24px;stroke:var(--clay);fill:none;stroke-width:1.8;transition:stroke .35s}
+.why-c h3{font-family:'Bodoni Moda',serif;font-size:18px;font-weight:600;color:var(--bark);margin-bottom:10px;transition:color .35s;position:relative;z-index:1}
+.why-c p{font-size:13px;color:var(--stone);line-height:1.7;transition:color .35s;position:relative;z-index:1;font-weight:300}
+
+/* ─── PROCESS ─── */
+#process{background:var(--bark);padding:96px 0;position:relative;overflow:hidden}
+#process::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c4794a' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.process-g{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.process-line{position:absolute;top:35px;left:calc(12.5% + 36px);right:calc(12.5% + 36px);height:1px;background:linear-gradient(90deg,var(--clay),rgba(196,121,74,.1));z-index:0}
+.process-step{text-align:center;padding:0 24px;position:relative;z-index:1}
+.step-num{width:72px;height:72px;border-radius:50%;background:var(--clay);color:#fff;font-family:'Bodoni Moda',serif;font-size:26px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;border:2px solid rgba(255,255,255,.1);transition:all .35s;position:relative}
+.step-num::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:1px dashed rgba(196,121,74,.35);animation:rotateDash 14s linear infinite}
+@keyframes rotateDash{to{transform:rotate(360deg)}}
+.process-step:hover .step-num{transform:scale(1.1);box-shadow:0 0 0 10px rgba(196,121,74,.12)}
+.process-step h3{font-size:15px;font-weight:600;color:#fff;margin-bottom:10px}
+.process-step p{font-size:13px;color:rgba(255,255,255,.5);line-height:1.7;font-weight:300}
+
+/* ─── TESTIMONIALS ─── */
+#testimonials{background:var(--cream);padding:88px 0}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.testi-card{background:var(--white);border:1px solid var(--border);padding:36px 30px;position:relative;transition:all .35s;border-radius:16px;overflow:hidden}
+.testi-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--clay);transform:scaleX(0);transition:transform .35s;transform-origin:left}
+.testi-card:hover{box-shadow:0 16px 48px rgba(92,74,50,.1);transform:translateY(-4px)}
+.testi-card:hover::after{transform:scaleX(1)}
+.testi-qmark{font-family:'Bodoni Moda',serif;font-size:80px;color:var(--clay);opacity:.1;position:absolute;top:12px;left:22px;line-height:1}
+.testi-stars{color:var(--gold);font-size:14px;margin-bottom:14px;letter-spacing:2px}
+.testi-qt{font-size:14px;color:var(--stone);line-height:1.85;font-style:italic;margin-bottom:22px;position:relative;z-index:1;font-weight:300}
+.testi-au{display:flex;align-items:center;gap:12px}
+.testi-av{width:44px;height:44px;border-radius:50%;background:var(--clay);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Bodoni Moda',serif}
+.testi-nm{font-weight:600;font-size:14px;color:var(--bark)}
+.testi-rl{font-size:11.5px;color:var(--muted);margin-top:2px}
+
+/* ─── CONTACT ─── */
+#contact{padding:0}
+.cmap{width:100%;height:280px}
+.cmap iframe{width:100%;height:100%;border:none;display:block}
+.cbody{display:grid;grid-template-columns:1fr 420px}
+.cform{padding:64px 56px;background:var(--white)}
+.cform h2{font-family:'Bodoni Moda',serif;font-size:34px;font-weight:700;color:var(--bark);margin-bottom:8px;letter-spacing:-.3px}
+.cform p{font-size:14px;color:var(--stone);margin-bottom:32px;line-height:1.7;font-weight:300}
+.cf{width:100%;padding:14px 18px;background:var(--warm);border:1.5px solid var(--border);font-family:'Outfit',sans-serif;font-size:13.5px;color:var(--bark);margin-bottom:12px;outline:none;transition:border-color .25s,box-shadow .25s;border-radius:8px}
+.cf:focus{border-color:var(--clay);box-shadow:0 0 0 3px rgba(196,121,74,.1)}
+.cf::placeholder{color:#bbb}
+textarea.cf{min-height:110px;resize:vertical}
+.cf-sbmt{background:var(--clay);color:#fff;border:none;cursor:pointer;padding:15px 40px;font-family:'Outfit',sans-serif;font-weight:600;font-size:13.5px;transition:all .28s;letter-spacing:.3px;border-radius:40px}
+.cf-sbmt:hover{background:var(--bark);transform:translateY(-1px);box-shadow:0 8px 24px rgba(196,121,74,.3)}
+.cf-ok{display:none;margin-top:14px;padding:12px 18px;background:var(--clay-light);border-left:3px solid var(--clay);color:var(--clay);font-size:13.5px;font-weight:600;border-radius:4px}
+.cf-ok.show{display:block}
+.cpanel{background:var(--clay);color:#fff;padding:64px 48px}
+.cpanel h2{font-family:'Bodoni Moda',serif;font-size:30px;font-weight:700;margin-bottom:10px;letter-spacing:-.3px}
+.cpanel>p{font-size:14px;color:rgba(255,255,255,.75);margin-bottom:40px;line-height:1.8;font-weight:300}
+.ci{display:flex;gap:16px;align-items:flex-start;margin-bottom:26px}
+.ci-dot{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;border:1px solid rgba(255,255,255,.15)}
+.ci-lbl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.5);display:block;margin-bottom:3px}
+.ci-txt{font-size:14px;color:#fff;font-weight:500;line-height:1.6}
+.ci-txt a{color:#fff;transition:opacity .2s}
+.ci-txt a:hover{opacity:.8}
+.cpanel-hours{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:20px 22px;margin-top:32px;border-radius:8px}
+.cpanel-hours h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:14px}
+.hour-row{display:flex;justify-content:space-between;font-size:13px;color:rgba(255,255,255,.8);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.hour-row:last-child{border-bottom:none}
+.hour-row span:last-child{font-weight:600;color:#fff}
+
+/* ─── FOOTER ─── */
+footer{background:var(--bark);color:rgba(255,255,255,.6);padding:72px 0 0}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:56px;padding-bottom:52px;border-bottom:1px solid rgba(255,255,255,.08)}
+.fb-logo{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.fb p{font-size:13px;color:rgba(255,255,255,.5);line-height:1.85;margin-bottom:20px;font-weight:300}
+.fb-soc{display:flex;gap:8px}
+.fb-soc a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:12px;transition:all .25s;border:1px solid rgba(255,255,255,.1)}
+.fb-soc a:hover{background:var(--clay);color:#fff;border-color:var(--clay);transform:translateY(-2px)}
+.fc h4{font-size:10px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:2.5px;margin-bottom:22px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.07)}
+.fc ul{list-style:none}
+.fc ul li{margin-bottom:10px}
+.fc ul li a{font-size:13px;color:rgba(255,255,255,.45);transition:all .22s;display:flex;align-items:center;gap:7px;font-weight:300}
+.fc ul li a::before{content:'→';color:var(--clay2);font-size:11px;transition:transform .2s}
+.fc ul li a:hover{color:#fff;padding-left:4px}
+.fc ul li a:hover::before{transform:translateX(3px)}
+.fn input{width:100%;padding:12px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#fff;font-family:'Outfit',sans-serif;font-size:13px;margin-bottom:10px;outline:none;transition:border-color .22s;border-radius:8px}
+.fn input:focus{border-color:var(--clay)}
+.fn input::placeholder{color:rgba(255,255,255,.3)}
+.fn .btn-clay{width:100%;text-align:center;display:block;padding:13px}
+.fbot{padding:20px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.fbot p{font-size:12px;color:rgba(255,255,255,.3)}
+.fbot a{color:rgba(255,255,255,.45);transition:color .2s}
+.fbot a:hover{color:#fff}
+.fbl{display:flex;gap:20px}
+.fbl a{font-size:12px;color:rgba(255,255,255,.3);transition:color .2s}
+.fbl a:hover{color:#fff}
+
+/* ─── FLOATING ─── */
+.floats{position:fixed;bottom:28px;left:22px;z-index:998;display:flex;flex-direction:column;gap:10px}
+.fl-btn{width:52px;height:52px;border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .28s;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.fl-btn:hover{transform:scale(1.1) translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.2)}
+.fl-wa{background:#25d366}
+.fl-call{background:var(--clay)}
+.btt{position:fixed;bottom:28px;right:28px;z-index:998;width:46px;height:46px;background:var(--clay);border:none;color:#fff;font-size:18px;cursor:pointer;border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:all .3s;box-shadow:0 4px 20px rgba(196,121,74,.4)}
+.btt.show{opacity:1;pointer-events:all}
+.btt:hover{background:var(--bark);transform:translateY(-3px)}
+
+/* ─── MODAL ─── */
+.modal-backdrop{position:fixed;inset:0;background:rgba(92,74,50,.6);z-index:9000;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(6px)}
+.modal-backdrop.open{opacity:1;pointer-events:all}
+.modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-48%) scale(.95);z-index:9001;background:var(--white);width:min(960px,95vw);max-height:92vh;opacity:0;pointer-events:none;transition:all .38s cubic-bezier(.16,1.2,.3,1);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.modal.open{opacity:1;pointer-events:all;transform:translate(-50%,-50%) scale(1)}
+.modal-inner{display:grid;grid-template-columns:1fr 1fr;flex:1;min-height:0;overflow:hidden}
+.modal-img{position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--warm);max-height:92vh}
+.modal-img-main{flex:1;min-height:280px;overflow:hidden;position:relative}
+.modal-img-main img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .22s}
+.modal-img-main img.fading{opacity:0}
+.modal-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:4px;background:var(--sand);flex-shrink:0}
+.modal-thumb{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:pointer;opacity:.4;border:2px solid transparent;transition:all .22s;display:block;border-radius:2px}
+.modal-thumb.active,.modal-thumb:hover{opacity:1;border-color:var(--clay)}
+.modal-badge-pill{position:absolute;top:14px;left:14px;background:var(--clay);color:#fff;font-size:9.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;z-index:2;border-radius:40px}
+.modal-body{padding:44px 40px;display:flex;flex-direction:column;overflow-y:auto;max-height:92vh}
+.modal-cat{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay);margin-bottom:10px}
+.modal-title{font-family:'Bodoni Moda',serif;font-size:28px;font-weight:700;color:var(--bark);line-height:1.15;margin-bottom:12px;letter-spacing:-.3px}
+.modal-rating{display:flex;align-items:center;gap:6px;margin-bottom:16px}
+.modal-stars{color:var(--gold);font-size:14px}
+.modal-rating span{font-size:12.5px;color:var(--muted)}
+.modal-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:20px;padding:14px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.modal-price .from{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.modal-price .amount{font-family:'Bodoni Moda',serif;font-size:36px;font-weight:700;color:var(--clay);letter-spacing:-.5px}
+.modal-desc{font-size:13.5px;color:var(--stone);line-height:1.85;margin-bottom:22px;flex:1;font-weight:300}
+.modal-features{display:flex;flex-direction:column;gap:8px;margin-bottom:26px}
+.modal-feature{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--bark)}
+.modal-feature::before{content:'✓';width:22px;height:22px;border-radius:50%;background:var(--clay-light);color:var(--clay);font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.modal-actions{display:flex;gap:12px;margin-top:auto}
+.modal-actions .btn-clay{flex:1;text-align:center;padding:14px}
+.modal-actions .btn-outline-clay{padding:14px 20px}
+.modal-close{position:absolute;top:14px;right:14px;width:36px;height:36px;background:var(--white);border:none;border-radius:50%;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--bark);box-shadow:0 2px 12px rgba(92,74,50,.15);transition:all .25s;z-index:10}
+.modal-close:hover{background:var(--clay);color:#fff;transform:rotate(90deg)}
+
+/* ─── SCROLL REVEAL ─── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1100px){
+  .footer-top{grid-template-columns:1fr 1fr}
+  .prod-grid{grid-template-columns:1fr 1fr}
+  .why-g{grid-template-columns:1fr 1fr}
+  .process-g{grid-template-columns:1fr 1fr;gap:32px}
+  .process-line{display:none}
+  .testi-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .hero-layout{grid-template-columns:1fr;padding-top:60px;padding-bottom:88px}
+  .hero-right{display:none}
+  .about-g{grid-template-columns:1fr;gap:56px}
+  .cbody{grid-template-columns:1fr}
+  .cpanel{padding:44px 32px}
+  .cat-intro{grid-template-columns:1fr;gap:20px}
+  .cat-intro-right{text-align:left}
+  .modal-inner{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .topbar-right{display:none}
+  .topbar .inner{padding:0 20px}
+  .nav-menu{display:none}
+  .hamburger{display:flex}
+  .mob-menu{display:block}
+  .nav-inner{padding:0 20px;height:64px}
+  .logo-mark{width:42px;height:42px}
+  .logo-text strong{font-size:16px}
+  .nav-cta{padding:0 16px;height:40px;font-size:11px}
+  section{padding:64px 0}
+  .wrap{padding:0 20px}
+  .hero-layout{padding:0 20px;padding-top:56px;padding-bottom:80px}
+  .hero-heading{font-size:clamp(36px,9vw,52px)}
+  .hero-body{font-size:14px}
+  .prod-grid{grid-template-columns:1fr}
+  .why-g{grid-template-columns:1fr 1fr}
+  .process-g{grid-template-columns:1fr 1fr}
+  .cform{padding:40px 24px}
+  .footer-top{grid-template-columns:1fr;gap:32px}
+  .fbot{flex-direction:column;text-align:center}
+  .sec-title{font-size:clamp(24px,7vw,36px)}
+}
+@media(max-width:480px){
+  .why-g{grid-template-columns:1fr}
+  .process-g{grid-template-columns:1fr}
+  .hero-heading{font-size:clamp(32px,10vw,44px)}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-btn-main,.hero-btn-ghost{text-align:center;justify-content:center}
+  .hero-stats{grid-template-columns:1fr;gap:0}
+  .hero-stat{border-right:none;border-bottom:1px solid var(--sand);padding:12px 0}
+  .hero-stat:last-child{border-bottom:none}
+  .hero-stat:nth-child(2){padding-left:0}
+  .logo-text span{display:none}
+}
+
+/* ─── GALLERY ─── */
+#gallery{background:var(--warm);padding:88px 0}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:12px}
+.gal-item{overflow:hidden;cursor:pointer;position:relative;background:var(--sand);border-radius:12px}
+.gal-item:nth-child(1){grid-row:span 2}
+.gal-item:nth-child(4){grid-row:span 2}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1),opacity .3s;display:block}
+.gal-item:hover img{transform:scale(1.07);opacity:.7}
+.gal-ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:22px;opacity:0;transition:opacity .3s;background:linear-gradient(to top,rgba(92,74,50,.75) 0%,transparent 60%);border-radius:12px}
+.gal-item:hover .gal-ov{opacity:1}
+.gal-ov span{color:#fff;font-weight:600;font-size:14px}
+.gal-ov small{color:rgba(255,255,255,.65);font-size:11.5px;margin-top:4px;display:block}
+
+@media(max-width:768px){
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .gal-item:nth-child(1),.gal-item:nth-child(4){grid-row:span 1}
+}
+@media(max-width:480px){
+  .gal-grid{grid-template-columns:1fr;grid-auto-rows:220px}
+}
+</style>
+</head>
+<body>
+
+<div class="promo-banner">
+  <p>✨ Free in-home consultation available in Harare. <strong>Book this week for priority scheduling.</strong><a href="#contact">Reserve your slot →</a></p>
+</div>
+
+<div class="topbar">
+  <div class="inner">
+    <div class="topbar-left">
+      <a href="https://facebook.com" target="_blank" class="tb-icon">f</a>
+      <a href="https://wa.me/263771115671" target="_blank" class="tb-icon">W</a>
+      <a href="https://instagram.com" target="_blank" class="tb-icon">ig</a>
+    </div>
+    <div class="topbar-right">
+      <div class="tb-item"><div><span class="tb-lbl">Call Us</span><span class="tb-val"><a href="tel:+263771115671">+263 77 111 5671</a></span></div></div>
+      <div class="tb-item"><div><span class="tb-lbl">Hours</span><span class="tb-val">Mon–Sat: 8AM–5PM</span></div></div>
+      <div class="tb-item"><div><span class="tb-lbl">Email</span><span class="tb-val"><a href="mailto:angmoskitchens36@gmail.com">angmoskitchens36@gmail.com</a></span></div></div>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo-wrap">
+      <div class="logo-mark">
+        <svg viewBox="0 0 32 32" fill="none" width="26" height="26">
+          <path d="M4 28V14L16 4l12 10v14H20v-8h-8v8H4z" fill="rgba(255,255,255,.9)" stroke="rgba(255,255,255,.3)" stroke-width=".5"/>
+          <rect x="13" y="20" width="6" height="8" fill="rgba(255,255,255,.35)"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <strong>Danport Kitchens</strong>
+        <span>Interior Designing</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="hd"><a href="#catalogue">Catalogue <span class="arr">▾</span></a>
+        <div class="drop">
+          <a href="#catalogue">Kitchens</a>
+          <a href="#catalogue">TV Wall Mounts</a>
+          <a href="#catalogue">Wardrobes</a>
+          <a href="#catalogue">Home Bar Designs</a>
+          <a href="#catalogue">Designer Closets</a>
+        </div>
+      </li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    <a href="#contact" class="nav-cta">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 10.7c0 .3-.1.6-.2.9-.2.3-.4.5-.6.7-.4.3-.8.5-1.3.5-.3 0-.7-.1-1-.2l-1-.4c-.3-.1-.6-.3-.9-.5L7.5 10l-1.7-1.6c-.2-.3-.4-.6-.5-.9l-.4-1c-.1-.3-.2-.7-.2-1 0-.5.1-.9.4-1.3.3-.4.6-.6 1.1-.6.1 0 .3 0 .4.1l.4.1c.1 0 .2.1.3.2l1.3 1.8c.1.1.1.2.2.3 0 .1.1.2.1.3 0 .1 0 .3-.1.4l-.3.4c0 .1-.1.1-.1.2s0 .1.1.2l.9.9.9.9c.1.1.2.1.3.1.1 0 .1-.1.2-.1l.4-.3c.1-.1.3-.1.4-.1.1 0 .2 0 .3.1l.3.1 1.8 1.1c.1.1.2.2.2.3v.2z"/></svg>
+      Get A Quote
+    </a>
+  </div>
+  <div class="mob-menu" id="mobMenu">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="mob-cta">Get A Free Quote</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero" style="padding:0">
+  <div class="hero-arc hero-arc-1"></div>
+  <div class="hero-arc hero-arc-2"></div>
+  <div class="hero-arc hero-arc-3"></div>
+
+  <div class="hero-layout">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-line"></span>
+        <span class="hero-eyebrow-text">Zimbabwe's Premier Kitchen Designers</span>
+      </div>
+      <h1 class="hero-heading">
+        Where Kitchens<br>Become <em>Works</em><br>of Art.
+      </h1>
+      <p class="hero-body">
+        From storm grey gloss to Folkstone finishes, bespoke TV wall mounts to full kitchen transformations — Danport Kitchens creates interiors that are breathtaking, functional and uniquely yours.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalogue" class="hero-btn-main">Browse Our Catalogue</a>
+        <a href="#contact" class="hero-btn-ghost">
+          Book Free Consult
+          <svg viewBox="0 0 20 20" fill="none" width="14" height="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">50<span class="plus">+</span></div>
+          <div class="hero-stat-lbl">Designs Available</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">100<span class="plus">%</span></div>
+          <div class="hero-stat-lbl">Custom Made</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5<span class="plus">★</span></div>
+          <div class="hero-stat-lbl">Client Rated</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img class="hero-img-main" src="m3.jpeg" alt="Premium Kitchen Design">
+      <img class="hero-img-sm1" src="m4.jpeg" alt="Kitchen Detail">
+      <img class="hero-img-sm2" src="m7.jpeg" alt="Kitchen Finish">
+      <div class="hero-float-badge">
+        <span class="badge-num">2024</span>
+        <span class="badge-lbl">Est. February</span>
+      </div>
+      <div class="hero-tag-pill">✦ Bespoke Interiors</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-track"></div>
+    <span class="scroll-label">Scroll</span>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-g">
+      <div class="about-img-wrap reveal-left">
+        <img class="about-img-main" src="m9.jpeg" alt="Danport Studio">
+        <div class="about-badge"><span class="big">50+</span><span class="sm">Premium Designs</span></div>
+      </div>
+      <div class="reveal-right">
+        <span class="sec-eyebrow">About Danport Kitchens</span>
+        <h2 class="sec-title">Zimbabwe's Most Refined Kitchen & Interior Studio</h2>
+        <p>Danport Kitchens is a premium interior design business based in Harare, Zimbabwe, specialising in bespoke fitted kitchens, TV wall mounts, wardrobes, designer closets and home bar designs. Every piece is crafted to your exact vision — no templates, no compromises.</p>
+        <p>With an extensive catalogue of over 50 unique designs — from Cappuccino Gloss and Storm Grey to Congo and Folkstone finishes — we bring world-class design to Zimbabwean homes.</p>
+        <div class="about-checks">
+          <div class="about-check"><div class="chk"><svg viewBox="0 0 11 11"><path d="M2 5.5l2.5 2.5 4.5-5"/></svg></div>Fully customised to your space & taste</div>
+          <div class="about-check"><div class="chk"><svg viewBox="0 0 11 11"><path d="M2 5.5l2.5 2.5 4.5-5"/></svg></div>Premium imported finishes & materials</div>
+          <div class="about-check"><div class="chk"><svg viewBox="0 0 11 11"><path d="M2 5.5l2.5 2.5 4.5-5"/></svg></div>Free home consultation & design session</div>
+          <div class="about-check"><div class="chk"><svg viewBox="0 0 11 11"><path d="M2 5.5l2.5 2.5 4.5-5"/></svg></div>Professional installation & aftercare</div>
+        </div>
+        <div class="about-tags">
+          <span class="about-tag">Gloss Kitchens</span>
+          <span class="about-tag">Matt Kitchens</span>
+          <span class="about-tag">TV Wall Mounts</span>
+          <span class="about-tag">Wardrobes</span>
+          <span class="about-tag">Designer Closets</span>
+          <span class="about-tag">Home Bars</span>
+          <span class="about-tag">Display Cabinets</span>
+        </div>
+        <a href="#catalogue" class="btn-clay">View Full Catalogue</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CATALOGUE -->
+<section id="catalogue">
+  <div class="wrap">
+    <div class="cat-intro">
+      <div class="reveal">
+        <span class="sec-eyebrow">Our Catalogue</span>
+        <h2 class="sec-title">Designs That Define Luxury</h2>
+        <p class="sec-sub">Every kitchen is a statement. Browse our full range of bespoke finishes, styles and interior solutions.</p>
+      </div>
+      <div class="cat-intro-right reveal d2">
+        <a href="#contact" class="btn-outline-clay">Request Custom Design</a>
+      </div>
+    </div>
+
+    <div class="cat-filters" id="catFilters">
+      <button class="cat-filter active" data-cat="all">All Designs</button>
+      <button class="cat-filter" data-cat="kitchen">Kitchens</button>
+      <button class="cat-filter" data-cat="tvwall">TV Wall Mounts</button>
+      <button class="cat-filter" data-cat="wardrobe">Wardrobes</button>
+      <button class="cat-filter" data-cat="other">Bar & Living</button>
+    </div>
+
+    <div class="prod-grid" id="prodGrid">
+
+      <div class="prod-card reveal d1" data-cat="kitchen" onclick="openModal('k1')">
+        <div class="prod-img">
+          <img src="high.webp" alt="High Premium Kitchen">
+          <span class="prod-badge-pill exclusive">Exclusive</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Premium Kitchen</span>
+          <h3 class="prod-title">High Premium End Kitchen</h3>
+          <p class="prod-desc">A full high-end kitchen transformation with ultra-premium finishes, integrated appliances and seamless cabinetry. The pinnacle of Danport craftsmanship.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$15,000</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d2" data-cat="kitchen" onclick="openModal('k2')">
+        <div class="prod-img">
+          <img src="gloss.webp" alt="Storm Grey Gloss">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Storm Grey Gloss</h3>
+          <p class="prod-desc">Bold storm grey high-gloss finish with chrome hardware. Clean lines and a dramatic modern aesthetic that commands attention.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$4,600</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d3" data-cat="kitchen" onclick="openModal('k3')">
+        <div class="prod-img">
+          <img src="m8.jpeg" alt="Scallery Folkstone">
+          <span class="prod-badge-pill">Popular</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Scallery Folkstone Gloss</h3>
+          <p class="prod-desc">Folkstone grey gloss finish in a refined scullery layout. Timeless, sophisticated and incredibly durable.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$2,700</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d1" data-cat="kitchen" onclick="openModal('k4')">
+        <div class="prod-img">
+          <img src="catsle.webp" alt="Castle Grey Gloss">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Castle Grey Gloss Combined</h3>
+          <p class="prod-desc">Elegant castle grey gloss cabinetry combined with contrasting tones. Perfect for open-plan living and dining.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$4,800</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d2" data-cat="kitchen" onclick="openModal('k5')">
+        <div class="prod-img">
+          <img src="cappucino.webp" alt="Cappuccino Gloss">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Cappuccino Gloss</h3>
+          <p class="prod-desc">Warm cappuccino high-gloss finish — inviting, elegant and perfectly paired with stone or marble countertops.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$10,000</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d3" data-cat="kitchen" onclick="openModal('k6')">
+        <div class="prod-img">
+          <img src="whitefinish.jpg" alt="Super Gloss White">
+          <span class="prod-badge-pill">Premium</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Super Gloss White Finish</h3>
+          <p class="prod-desc">Crisp, bright super-gloss white kitchen with handleless doors and integrated lighting. The ultimate in contemporary design.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$5,500</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d1" data-cat="kitchen" onclick="openModal('k7')">
+        <div class="prod-img">
+          <img src="high.webp" alt="Candy Gloss Red">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Statement Kitchen</span>
+          <h3 class="prod-title">Candy Gloss Red Kitchen</h3>
+          <p class="prod-desc">A bold, showstopping candy-red gloss kitchen for those who make a statement. High drama, high style.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$4,800</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d2" data-cat="kitchen" onclick="openModal('k8')">
+        <div class="prod-img">
+          <img src="m3.jpeg" alt="Matt Black Carbon">
+          <span class="prod-badge-pill exclusive">Exclusive</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Matt Kitchen</span>
+          <h3 class="prod-title">Matt Black & Carbon Blade</h3>
+          <p class="prod-desc">Industrial-luxe matt black with carbon blade accents. Moody, masculine and utterly unforgettable.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$13,800</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d3" data-cat="kitchen" onclick="openModal('k9')">
+        <div class="prod-img">
+          <img src="gloss.webp" alt="Folkstone Grey Gloss">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Gloss Kitchen</span>
+          <h3 class="prod-title">Folkstone Grey Gloss</h3>
+          <p class="prod-desc">The classic Folkstone grey finish — refined, versatile and endlessly elegant. Available with extras including spice rack and vegetable racks.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$4,500</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d1" data-cat="tvwall" onclick="openModal('tv1')">
+        <div class="prod-img">
+          <img src="tv.webp" alt="TV Wall Mount Armani">
+          <span class="prod-badge-pill special">On Special</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">TV Wall Mount</span>
+          <h3 class="prod-title">Armani Gloss 2024</h3>
+          <p class="prod-desc">2024 Armani-inspired TV wall mount with gloss surround, LED ambient lighting and integrated storage. Sleek and stunning.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$950</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d2" data-cat="tvwall" onclick="openModal('tv2')">
+        <div class="prod-img">
+          <img src="tv2.webp" alt="TV Wall with Ice Laser">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">TV Wall Mount</span>
+          <h3 class="prod-title">Ice Laser Light Wall</h3>
+          <p class="prod-desc">Premium TV wall mount with stunning ice laser lighting system and marble-effect surround. A living room centerpiece.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$1,200</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d3" data-cat="tvwall" onclick="openModal('tv3')">
+        <div class="prod-img">
+          <img src="tv3.webp" alt="Golden Glass TV Wall">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">TV Wall Mount</span>
+          <h3 class="prod-title">TV Mount with Golden Glass</h3>
+          <p class="prod-desc">A luxurious TV wall installation featuring golden glass panels and warm ambient glow. True statement furniture.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$1,800</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d1" data-cat="wardrobe" onclick="openModal('w1')">
+        <div class="prod-img">
+          <img src="wad.webp" alt="Melamine Wardrobe">
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Wardrobe</span>
+          <h3 class="prod-title">Melamine Wardrobe</h3>
+          <p class="prod-desc">Clean melamine-finish wardrobe with full-length mirrors, soft-close doors and customisable interior layout.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$1,400</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d2" data-cat="wardrobe" onclick="openModal('w2')">
+        <div class="prod-img">
+          <img src="closet.webp" alt="Designer Closet">
+          <span class="prod-badge-pill">Designer</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Closet</span>
+          <h3 class="prod-title">Customized Designer Closet</h3>
+          <p class="prod-desc">Bespoke walk-in closet in Dublane grey gloss white finish. Shoe racks, drawer inserts, lighting and display sections included.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$1,600</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="prod-card reveal d3" data-cat="other" onclick="openModal('b1')">
+        <div class="prod-img">
+          <img src="bar.webp" alt="Sahara Home Bar">
+          <span class="prod-badge-pill special">Signature</span>
+          <div class="prod-overlay"><button class="prod-overlay-btn">View Details</button></div>
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">Home Bar</span>
+          <h3 class="prod-title">Sahara Home Bar Design</h3>
+          <p class="prod-desc">A stunning Sahara-inspired home bar with warm tones, display shelving, integrated lighting and a marble top counter.</p>
+          <div class="prod-footer">
+            <div><span class="prod-price-from">Starting from</span><span class="prod-price-amount">US$2,700</span></div>
+            <button class="prod-cta">Details</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="sec-eyebrow">Why Danport</span>
+      <h2 class="sec-title">Crafted with Intention.<br>Built to Impress.</h2>
+    </div>
+    <div class="why-g">
+      <div class="why-c reveal d1">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <h3>Premium Finishes</h3>
+        <p>We use only top-grade imported materials and finishes — from high-gloss lacquers to premium matt textures that stand the test of time.</p>
+      </div>
+      <div class="why-c reveal d2">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h3>On-Time Delivery</h3>
+        <p>We commit to timelines and honour them. Every project is managed professionally from consultation to final handover.</p>
+      </div>
+      <div class="why-c reveal d3">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Guaranteed Quality</h3>
+        <p>All Danport installations come with a full workmanship guarantee. Your satisfaction is our non-negotiable standard.</p>
+      </div>
+      <div class="why-c reveal d4">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3>Designed for You</h3>
+        <p>No two Danport kitchens are the same. Every design is tailored to your space, lifestyle and aesthetic vision.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head center" style="margin-bottom:72px">
+      <span class="sec-eyebrow" style="color:#e8c9ae">Our Process</span>
+      <h2 class="sec-title" style="color:#fff">From Idea to<br><em style="font-style:italic;color:var(--clay2)">Dream Kitchen</em></h2>
+    </div>
+    <div class="process-g">
+      <div class="process-line"></div>
+      <div class="process-step reveal d1"><div class="step-num">01</div><h3>Free Consultation</h3><p>We visit your home, understand your vision and take measurements — all at no cost to you.</p></div>
+      <div class="process-step reveal d2"><div class="step-num">02</div><h3>Design & Proposal</h3><p>We present a detailed design with your chosen finishes and a transparent, itemised quote.</p></div>
+      <div class="process-step reveal d3"><div class="step-num">03</div><h3>Fabrication</h3><p>Your kitchen is precision-built in our workshop using premium materials and expert craftsmanship.</p></div>
+      <div class="process-step reveal d4"><div class="step-num">04</div><h3>Installation</h3><p>We install everything professionally, clean up fully and present you with your stunning new space.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="sec-eyebrow">Our Portfolio</span>
+      <h2 class="sec-title">Kitchens We've Brought to Life</h2>
+      <p class="sec-sub">A glimpse into the transformations we've delivered across Zimbabwe.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item reveal d1"><img src="gloss.webp" alt="Kitchen 1"><div class="gal-ov"><span>Folkstone Gloss Kitchen</span><small>Harare, Zimbabwe</small></div></div>
+      <div class="gal-item reveal d2"><img src="m4.jpeg" alt="Kitchen 2"><div class="gal-ov"><span>Storm Grey Kitchen</span><small>Borrowdale</small></div></div>
+      <div class="gal-item reveal d3"><img src="cappucino.webp" alt="Kitchen 3"><div class="gal-ov"><span>Cappuccino Gloss</span><small>Mount Pleasant</small></div></div>
+      <div class="gal-item reveal d1"><img src="gloss.webp" alt="Kitchen 4"><div class="gal-ov"><span>Super Gloss White</span><small>Harare CBD</small></div></div>
+      <div class="gal-item reveal d2"><img src="wad.webp" alt="Wardrobe"><div class="gal-ov"><span>Designer Wardrobe</span><small>Greendale</small></div></div>
+      <div class="gal-item reveal d3"><img src="bar.webp" alt="Bar"><div class="gal-ov"><span>Sahara Home Bar</span><small>Highlands</small></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="sec-eyebrow">Client Words</span>
+      <h2 class="sec-title">What Our Clients Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal d1">
+        <div class="testi-qmark">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-qt">"Danport completely transformed our kitchen. The storm grey gloss finish is absolutely stunning — every guest comments on it. Professional, on-time and exceptional quality."</p>
+        <div class="testi-au"><div class="testi-av">TM</div><div><div class="testi-nm">Tariro Moyo</div><div class="testi-rl">Homeowner, Borrowdale</div></div></div>
+      </div>
+      <div class="testi-card reveal d2">
+        <div class="testi-qmark">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-qt">"The Sahara home bar is a dream come true. Danport listened to exactly what I wanted and delivered beyond my expectations. Worth every single dollar."</p>
+        <div class="testi-au"><div class="testi-av">CN</div><div><div class="testi-nm">Chiedza Ncube</div><div class="testi-rl">Client, Mount Pleasant</div></div></div>
+      </div>
+      <div class="testi-card reveal d3">
+        <div class="testi-qmark">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-qt">"Our designer closet is beautiful. The Dublane grey finish is exactly what we saw in the catalogue. The whole experience from consultation to install was seamless."</p>
+        <div class="testi-au"><div class="testi-av">RS</div><div><div class="testi-nm">Rudo Sithole</div><div class="testi-rl">Client, Greendale</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" style="padding:0">
+  <div class="cmap"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121066.4!2d31.0027!3d-17.8249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4e706b17269%3A0xfc8c6a4c3c34b37d!2sHarare%2C%20Zimbabwe!5e0!3m2!1sen!2szw!4v1698000000" allowfullscreen loading="lazy"></iframe></div>
+  <div class="cbody">
+    <div class="cform">
+      <h2>Start Your Dream Kitchen</h2>
+      <p>Tell us about your vision and we'll get back to you within 24 hours with a free design consultation.</p>
+      <form onsubmit="cSub(event)">
+        <input class="cf" type="text" placeholder="Full Name*" required>
+        <input class="cf" type="email" placeholder="Email Address*" required>
+        <input class="cf" type="tel" placeholder="Phone Number*" required>
+        <select class="cf" required style="cursor:pointer">
+          <option value="" disabled selected>Select a Service*</option>
+          <option>Kitchen Design & Installation</option>
+          <option>TV Wall Mount</option>
+          <option>Wardrobe / Designer Closet</option>
+          <option>Home Bar Design</option>
+          <option>Display Cabinet</option>
+          <option>Other / Multiple Services</option>
+        </select>
+        <textarea class="cf" placeholder="Tell us about your project — finish preferences, budget, timeline (optional)"></textarea>
+        <button class="cf-sbmt" type="submit">Send My Enquiry</button>
+        <div class="cf-ok" id="cfOk">✓ Thank you! We'll be in touch within 24 hours.</div>
+      </form>
+    </div>
+    <div class="cpanel">
+      <h2>Let's Talk Design</h2>
+      <p>We'd love to hear about your vision. Reach us any way that works for you — we respond fast.</p>
+      <div class="ci"><div class="ci-dot">📍</div><div><span class="ci-lbl">Location</span><span class="ci-txt">Harare, Zimbabwe<br>Serving nationwide</span></div></div>
+      <div class="ci"><div class="ci-dot">📞</div><div><span class="ci-lbl">Call / WhatsApp</span><span class="ci-txt"><a href="tel:+263771115671">+263 77 111 5671</a></span></div></div>
+      <div class="ci"><div class="ci-dot">✉</div><div><span class="ci-lbl">Email</span><span class="ci-txt"><a href="mailto:angmoskitchens36@gmail.com">angmoskitchens36@gmail.com</a></span></div></div>
+      <div class="ci"><div class="ci-dot">ig</div><div><span class="ci-lbl">Instagram</span><span class="ci-txt"><a href="https://instagram.com" target="_blank">@danportkitchens</a></span></div></div>
+      <div class="cpanel-hours">
+        <h4>Business Hours</h4>
+        <div class="hour-row"><span>Monday – Friday</span><span>8:00 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span>Saturday</span><span>8:00 AM – 2:00 PM</span></div>
+        <div class="hour-row"><span>Sunday</span><span>By Appointment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="fb">
+        <div class="fb-logo">
+          <div style="width:44px;height:44px;border-radius:50%;background:var(--clay);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg viewBox="0 0 32 32" fill="none" width="24" height="24"><path d="M4 28V14L16 4l12 10v14H20v-8h-8v8H4z" fill="rgba(255,255,255,.9)"/></svg>
+          </div>
+          <div><strong style="font-family:'Bodoni Moda',serif;font-size:16px;font-weight:700;color:#fff;display:block">Danport Kitchens</strong><span style="font-size:9.5px;color:var(--clay2);letter-spacing:1.5px;text-transform:uppercase">Interior Designing</span></div>
+        </div>
+        <p>Zimbabwe's premier kitchen and interior design studio. Bespoke gloss, matt and premium finishes tailored to your exact vision. Based in Harare, serving nationwide.</p>
+        <div class="fb-soc">
+          <a href="https://facebook.com" target="_blank">f</a>
+          <a href="https://wa.me/263771115671" target="_blank">W</a>
+          <a href="https://instagram.com" target="_blank">ig</a>
+          <a href="mailto:angmoskitchens36@gmail.com">✉</a>
+        </div>
+      </div>
+      <div class="fc">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="fc">
+        <h4>Our Designs</h4>
+        <ul>
+          <li><a href="#catalogue">Gloss Kitchens</a></li>
+          <li><a href="#catalogue">Matt Kitchens</a></li>
+          <li><a href="#catalogue">TV Wall Mounts</a></li>
+          <li><a href="#catalogue">Wardrobes</a></li>
+          <li><a href="#catalogue">Designer Closets</a></li>
+          <li><a href="#catalogue">Home Bar Designs</a></li>
+        </ul>
+      </div>
+      <div class="fc fn">
+        <h4>Stay Inspired</h4>
+        <p style="font-size:13px;color:rgba(255,255,255,.45);margin-bottom:18px;line-height:1.75;font-weight:300">Get design inspiration and exclusive offers straight to your inbox.</p>
+        <input type="email" placeholder="Your email address" id="nlE">
+        <a href="#" class="btn-clay" onclick="nlS(event)">Subscribe</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <p>Copyright © 2026 <a href="#">Danport Kitchens</a>. All rights reserved. Harare, Zimbabwe.</p>
+      <div class="fbl"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <a href="tel:+263771115671" class="fl-btn fl-call" title="Call Us">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+  <a href="https://wa.me/263771115671" target="_blank" class="fl-btn fl-wa" title="WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.988-1.35A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 0 1-4.331-1.273l-.31-.184-3.22.87.87-3.145-.202-.322A8 8 0 1 1 12 20z"/></svg>
+  </a>
+</div>
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" onclick="closeModal()"></div>
+<div class="modal" id="modal">
+  <button class="modal-close" onclick="closeModal()">✕</button>
+  <div class="modal-inner">
+    <div class="modal-img">
+      <div class="modal-img-main"><img id="modalMainImg" src="" alt=""><span class="modal-badge-pill" id="modalBadge"></span></div>
+      <div class="modal-thumbs" id="modalThumbs"></div>
+    </div>
+    <div class="modal-body">
+      <span class="modal-cat" id="modalCat"></span>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <div class="modal-rating"><span class="modal-stars">★★★★★</span><span id="modalReviews"></span></div>
+      <div class="modal-price-row"><div class="modal-price"><span class="from">Priced from</span><span class="amount" id="modalPrice"></span></div></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-features" id="modalFeatures"></div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn-clay" onclick="closeModal()">Get A Quote</a>
+        <a href="https://wa.me/263771115671" target="_blank" class="btn-outline-clay">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* NAV */
+const ham=document.getElementById('ham'),mob=document.getElementById('mobMenu');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open')});
+mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ham.classList.remove('open');mob.classList.remove('open')}));
+
+/* BTT */
+const btt=document.getElementById('btt');
+window.addEventListener('scroll',()=>btt.classList.toggle('show',window.scrollY>400));
+
+/* SCROLL REVEAL */
+const revEls=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}});
+},{threshold:.12,rootMargin:'0px 0px -40px 0px'}).observe;
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+revEls.forEach(el=>observer.observe(el));
+
+/* CATALOGUE FILTER */
+document.querySelectorAll('.cat-filter').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.cat-filter').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat=btn.dataset.cat;
+    document.querySelectorAll('.prod-card').forEach(card=>{
+      const match=cat==='all'||card.dataset.cat===cat;
+      card.style.display=match?'flex':'none';
+      if(match)card.style.opacity='0',card.style.transform='translateY(20px)',
+        setTimeout(()=>{card.style.transition='all .4s cubic-bezier(.16,1,.3,1)';card.style.opacity='1';card.style.transform='translateY(0)'},10);
+    });
+  });
+});
+
+/* FORM */
+function cSub(e){
+  e.preventDefault();
+  const f=e.target;
+  const name=f.querySelector('input[type=text]').value;
+  const email=f.querySelector('input[type=email]').value;
+  const phone=f.querySelector('input[type=tel]').value;
+  const service=f.querySelector('select').value;
+  const message=f.querySelector('textarea').value||'No additional details';
+  const subject=encodeURIComponent('New Enquiry – '+service+' | Danport Kitchens');
+  const body=encodeURIComponent('New enquiry from Danport Kitchens website:\n\nName: '+name+'\nEmail: '+email+'\nPhone: '+phone+'\nService: '+service+'\nMessage: '+message);
+  window.open('mailto:angmoskitchens36@gmail.com?subject='+subject+'&body='+body,'_blank');
+  const waMsg=encodeURIComponent('Hi Danport Kitchens! I just submitted an enquiry:\n\nName: '+name+'\nPhone: '+phone+'\nService: '+service+'\nMessage: '+message);
+  setTimeout(()=>window.open('https://wa.me/263771115671?text='+waMsg,'_blank'),600);
+  const ok=document.getElementById('cfOk');
+  ok.classList.add('show');
+  f.querySelectorAll('input,textarea,select').forEach(el=>el.value='');
+  setTimeout(()=>ok.classList.remove('show'),8000);
+}
+function nlS(e){
+  e.preventDefault();
+  const v=document.getElementById('nlE').value;
+  if(v){alert('Subscribed! Thank you.');document.getElementById('nlE').value='';}
+  else alert('Please enter your email.');
+}
+
+/* PRODUCTS DATA */
+
+const products={
+  k1:{imgs:['https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=85','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=400&q=80','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80'],badge:'Exclusive',cat:'Premium Kitchen',title:'High Premium End Kitchen',reviews:'5.0 (12 projects)',price:'US$15,000',desc:'The pinnacle of Danport Kitchens craftsmanship. This fully bespoke high-end kitchen features ultra-premium imported finishes, seamless handleless cabinetry, integrated high-end appliances and custom lighting. Designed for those who accept nothing but the very best.',features:['Fully bespoke design & layout','Ultra-premium imported cabinet finishes','Integrated appliance spaces','Custom under-cabinet & ambient lighting','Granite or quartz countertop options','Dedicated project manager throughout']},
+  k2:{imgs:['https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=85','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&q=80','https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&q=80'],badge:'Popular',cat:'Gloss Kitchen',title:'Storm Grey Gloss',reviews:'5.0 (18 projects)',price:'US$4,600',desc:'Our bold Storm Grey high-gloss kitchen finish delivers a dramatic, modern aesthetic. Paired with chrome hardware and seamless joints, this kitchen commands attention in any home. Available as a standard kitchen or with a callcat finish for added exclusivity.',features:['Storm grey high-gloss doors','Chrome or brushed gold hardware options','Seamless integrated handles','Soft-close hinges & drawer runners','Splashback & countertop included','Available with or without extras']},
+  k3:{imgs:['https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=800&q=85','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80'],badge:'Popular',cat:'Gloss Kitchen',title:'Scallery Folkstone Gloss',reviews:'4.9 (9 projects)',price:'US$2,700',desc:"Folkstone grey — one of our most sought-after finishes — in a refined scullery kitchen layout. Timeless, sophisticated and designed for everyday functionality without compromising on elegance. Our most accessible premium finish.",features:['Folkstone grey gloss finish','Scullery layout with integrated sink','Ample storage cabinetry','Countertop options available','Splashback tile or glass options','Quick lead time available']},
+  k4:{imgs:['https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=85','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&q=80'],badge:'',cat:'Gloss Kitchen',title:'Castle Grey Gloss Combined',reviews:'5.0 (7 projects)',price:'US$4,800',desc:'Castle grey gloss cabinetry combined with a contrasting tone — typically an island or upper cabinet in a complementary shade. Perfect for open-plan kitchens and living spaces where the kitchen is the centrepiece.',features:['Castle grey gloss primary finish','Contrasting island or upper unit tone','Island design included in price','Full-height pantry options','Matching splashback design','Professional installation included']},
+  k5:{imgs:['https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=85','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&q=80'],badge:'',cat:'Gloss Kitchen',title:'Cappuccino Gloss',reviews:'5.0 (11 projects)',price:'US$10,000',desc:"Warm, inviting and undeniably elegant — our Cappuccino Gloss kitchen is one of Danport's signature designs. The rich cappuccino tone pairs beautifully with stone countertops and warm wood accents, creating a kitchen that feels as good as it looks.",features:['Warm cappuccino high-gloss finish','Pairs with stone, marble or quartz tops','Integrated or exposed handle options','Full-height cabinetry available','Wine rack & display shelf add-ons','Warm LED lighting integration']},
+  k6:{imgs:['https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=85','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80'],badge:'Premium',cat:'Gloss Kitchen',title:'Super Gloss White Finish',reviews:'5.0 (14 projects)',price:'US$5,500',desc:'The Super Gloss White Kitchen is a crisp, bright and thoroughly modern design. Handleless doors, under-cabinet LED lighting and an integrated sink create a seamless, clean aesthetic that makes any kitchen feel bigger and brighter.',features:['Super high-gloss white finish','Handleless push-to-open doors','Under-cabinet LED strip lighting','Integrated sink & tap included','White glass or tile splashback','Low-maintenance surface coating']},
+  k7:{imgs:['https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=82','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80','https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&q=80'],badge:'',cat:'Statement Kitchen',title:'Candy Gloss Red Kitchen',reviews:'4.9 (6 projects)',price:'US$4,800',desc:"Bold. Unapologetic. Unforgettable. Our Candy Gloss Red kitchen is for those who refuse to blend in. The deep candy-red high-gloss finish paired with chrome hardware creates a kitchen that's as much a work of art as it is a cooking space.",features:['Deep candy-red high-gloss doors','Chrome hardware throughout','Integrated appliance pockets','High-contrast countertop options','Full professional design service','Stunning statement centrepiece']},
+  k8:{imgs:['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=85','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80'],badge:'Exclusive',cat:'Matt Kitchen',title:'Matt Black & Carbon Blade',reviews:'5.0 (5 projects)',price:'US$13,800',desc:'Our most exclusive dark kitchen design. Industrial-luxe matt black cabinetry combined with carbon blade door accents creates a moody, masculine and utterly sophisticated kitchen. This design commands a room and starts a conversation.',features:['Matt black lacquer finish','Carbon blade accent doors','Matte black integrated hardware','Waterfall countertop design','Ambient under-cabinet lighting','Bespoke design consultation included']},
+  k9:{imgs:['https://images.unsplash.com/photo-1556912167-f556f1f39fdf?w=800&q=80','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80','https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80'],badge:'',cat:'Gloss Kitchen',title:'Folkstone Grey Gloss',reviews:'5.0 (16 projects)',price:'US$4,500',desc:'The timeless classic. Our Folkstone Grey Gloss kitchen is one of our most popular designs for good reason — versatile, refined and endlessly elegant. Available with extras including a spice rack, vegetable racks and integrated wine storage.',features:['Folkstone grey gloss finish','Soft-close throughout','Optional spice & vegetable racks','Optional integrated wine rack','Multiple countertop finish options','Available with extras package']},
+  tv1:{imgs:['https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&q=85','https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80','https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80','https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80'],badge:'On Special',cat:'TV Wall Mount',title:'TV Wall Mount 2024 Armani Gloss',reviews:'4.9 (8 projects)',price:'US$950',desc:'Our 2024 Armani-inspired TV wall mount unit features a gloss-finish surround, integrated LED ambient lighting and built-in storage compartments. A stunning focal point for any living room that blends technology seamlessly into the design.',features:['Armani-inspired gloss finish','Integrated LED ambient lighting','Built-in storage below & beside','Cable management system','Custom sizing available','Quick 2-week lead time']},
+  tv2:{imgs:['https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=85','https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80','https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80','https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80'],badge:'',cat:'TV Wall Mount',title:'TV Wall Mount with Ice Laser Lighting',reviews:'5.0 (6 projects)',price:'US$1,200',desc:'A premium TV wall mount unit featuring a stunning ice laser lighting system — a unique illumination effect that creates an unforgettable atmosphere. Marble-effect surround panel with integrated shelving makes this a true living room centrepiece.',features:['Ice laser lighting system','Marble-effect surround panel','Floating shelves with backlight','Full cable concealment','Supports up to 85" TV','Custom colour options available']},
+  tv3:{imgs:['https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85','https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80','https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80','https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80'],badge:'',cat:'TV Wall Mount',title:'TV Wall Mount with Golden Glass',reviews:'5.0 (4 projects)',price:'US$1,800',desc:'Luxury meets living with our golden glass TV wall installation. Warm golden glass panels flank the TV with an ambient glow that transforms the entire room. Paired with a high-gloss cabinet below, this is the ultimate in statement living room design.',features:['Golden glass panel surround','Ambient warm glow lighting','High-gloss base cabinet','Hidden cable management','Adjustable display shelving','Bespoke sizing available']},
+  w1:{imgs:['https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=800&q=85','https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&q=80','https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=400&q=80','https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&q=80'],badge:'',cat:'Wardrobe',title:'Melamine Wardrobe',reviews:'4.9 (12 projects)',price:'US$1,400',desc:'Our clean, practical melamine-finish wardrobe is designed for maximum storage and everyday functionality. Available with full-length mirrors, soft-close sliding or hinged doors, and a fully customisable interior layout including rails, shelves and drawer inserts.',features:['Premium melamine finish','Full-length mirror option','Soft-close doors & drawers','Customisable interior layout','Hanging rails, shelves & drawers','Available in multiple colours']},
+  w2:{imgs:['https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=85','https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=400&q=80','https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&q=80','https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=400&q=80'],badge:'Designer',cat:'Closet',title:'Customized Designer Closet',reviews:'5.0 (7 projects)',price:'US$1,600',desc:'A bespoke walk-in closet designed around your lifestyle. Available in Dublane grey gloss white or any of our standard finishes. Shoe display racks, soft-close drawers, integrated LED lighting, jewellery inserts and island unit options available.',features:['Dublane grey gloss finish or custom','Built-in shoe display racks','Soft-close drawer inserts','LED interior lighting','Island unit option available','Jewellery tray & accessory inserts']},
+  b1:{imgs:['https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=85','https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=400&q=80','https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80','https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80'],badge:'Signature',cat:'Home Bar',title:'Sahara Home Bar Design',reviews:'5.0 (5 projects)',price:'US$2,700',desc:'The Sahara Home Bar is one of our signature pieces — a beautifully crafted home bar unit with warm Sahara-inspired tones, open display shelving for bottles and glassware, integrated LED lighting and a marble-effect counter top. Perfect for entertaining.',features:['Sahara warm-tone cabinet finish','Marble-effect bar counter top','Open bottle display shelving','Glassware hanging rack','Integrated LED mood lighting','Matching bar stools available']}
+};
+
+function switchImg(src,el){
+  const img=document.getElementById('modalMainImg');
+  img.classList.add('fading');
+  setTimeout(()=>{img.src=src;img.classList.remove('fading');},200);
+  document.querySelectorAll('.modal-thumb').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+}
+function openModal(id){
+  const p=products[id];if(!p)return;
+  document.getElementById('modalMainImg').src=p.imgs[0];
+  document.getElementById('modalBadge').textContent=p.badge||'';
+  document.getElementById('modalBadge').style.display=p.badge?'block':'none';
+  document.getElementById('modalCat').textContent=p.cat;
+  document.getElementById('modalTitle').textContent=p.title;
+  document.getElementById('modalReviews').textContent=p.reviews;
+  document.getElementById('modalPrice').textContent=p.price;
+  document.getElementById('modalDesc').textContent=p.desc;
+  document.getElementById('modalThumbs').innerHTML=p.imgs.map((src,i)=>`<img class="modal-thumb${i===0?' active':''}" src="${src}" alt="" onclick="switchImg('${src}',this)">`).join('');
+  document.getElementById('modalFeatures').innerHTML=p.features.map(f=>`<div class="modal-feature">${f}</div>`).join('');
+  document.getElementById('modal').classList.add('open');
+  document.getElementById('modalBackdrop').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+  document.getElementById('modalBackdrop').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+</script>
+</body>
+</html>
